@@ -18,6 +18,31 @@ Open-source design editor. Opens `.fig` and `.pen` design files, includes built-
 brew install open-pencil/tap/open-pencil
 ```
 
+**Linux (`x86_64-linux`, Nix flakes):**
+
+Direct package use:
+
+```nix
+inputs.open-pencil.url = "github:open-pencil/open-pencil";
+
+environment.systemPackages = [
+  inputs.open-pencil.packages.${pkgs.system}.default
+];
+```
+
+Overlay use:
+
+```nix
+inputs.open-pencil.url = "github:open-pencil/open-pencil";
+
+nixpkgs.overlays = [ inputs.open-pencil.overlays.default ];
+
+environment.systemPackages = with pkgs; [
+  openPencil
+  pkgs."open-pencil"
+];
+```
+
 Or download from the [releases page](https://github.com/open-pencil/open-pencil/releases/latest), or [use the web app](https://app.openpencil.dev) — no install needed.
 
 ## What it does

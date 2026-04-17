@@ -5,6 +5,7 @@
 ### Features
 
 - Add stdio transport for MCP server — `openpencil-mcp` now works as a proper stdio MCP server for Claude Code, Cursor, etc. HTTP server available as `openpencil-mcp-http`.
+- Add a Linux Nix flake package and dev shell — install OpenPencil from the repository via flake package outputs or the provided overlay.
 
 ### Fixes
 
